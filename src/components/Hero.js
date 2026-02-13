@@ -5,7 +5,7 @@ import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 // Floating Cursor Component
 const FloatingCursor = ({ color, name, initialTop, initialLeft, delay, duration, gatheredDest, isGathered }) => (
     <div
-        className={`absolute pointer-events-none z-50 transition-all duration-[2000ms] ease-in-out ${!isGathered ? 'animate-float-cursor' : ''}`}
+        className={`absolute pointer-events-none z-50 transition-all duration-[4000ms] ease-in-out ${!isGathered ? 'animate-float-cursor' : ''}`}
         style={{
             top: isGathered ? gatheredDest.top : initialTop,
             left: isGathered ? gatheredDest.left : initialLeft,
@@ -29,10 +29,13 @@ const FloatingCursor = ({ color, name, initialTop, initialLeft, delay, duration,
 );
 
 // Lottie Animation Component
-const LottieAnimation = () => {
+const LottieAnimation = ({ scrolled }) => {
     return (
         <div className="scroll-reveal mb-10 opacity-0 animate-[fadeIn_1.2s_ease-out_forwards] flex justify-center">
-            <div className="w-[26rem] h-[26rem] md:w-[34rem] md:h-[34rem] relative">
+            <div
+                className="w-[26rem] h-[26rem] md:w-[34rem] md:h-[34rem] relative transition-transform duration-100 ease-out"
+                style={{ transform: `scale(${1 + scrolled * 0.0005})` }}
+            >
                 <DotLottieReact
                     src="https://lottie.host/9b4f28c5-9093-4a73-93c4-d2ad152286ea/QVoTUkL3Xu.lottie"
                     loop
@@ -166,7 +169,7 @@ export default function Hero() {
                 </h1>
 
                 {/* Lottie Animation - Designer */}
-                <LottieAnimation />
+                <LottieAnimation scrolled={scrolled} />
 
 
             </div>
