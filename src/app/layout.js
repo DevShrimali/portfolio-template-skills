@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${cormorant.variable}`}>
       <body className="grain-overlay bg-obsidian text-text-main antialiased">
-        <CustomCursor />
+
         {children}
       </body>
     </html>

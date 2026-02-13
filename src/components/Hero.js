@@ -13,14 +13,14 @@ const FloatingCursor = ({ color, name, initialTop, initialLeft, delay, duration,
             animationDuration: duration
         }}
     >
-        <svg width="60" height="60" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="drop-shadow-lg relative z-20">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-10 h-10 md:w-[60px] md:h-[60px] drop-shadow-lg relative z-20">
             <g>
                 <path fillRule="evenodd" clipRule="evenodd" d="M28.6355 15.5813L14.0108 8.87001L17.4698 24.7135L21.6964 18.4558L28.6355 15.5813Z" fill={color} />
                 <path d="M27.3848 15.5575L21.5049 17.994L21.3663 18.0517L21.2823 18.1757L17.709 23.4657L14.712 9.74208L27.3848 15.5575Z" stroke="white" strokeMiterlimit="16" />
             </g>
         </svg>
         <div
-            className="absolute top-[40px] left-[48px] px-2 py-1.5 rounded-br-lg rounded-bl-lg rounded-tr-lg text-[12px] font-bold whitespace-nowrap text-white shadow-xl backdrop-blur-sm border border-white/20 z-10"
+            className="absolute top-[30px] left-[35px] md:top-[40px] md:left-[48px] px-1.5 py-1 md:px-2 md:py-1.5 rounded-br-lg rounded-bl-lg rounded-tr-lg text-[10px] md:text-[12px] font-bold whitespace-nowrap text-white shadow-xl backdrop-blur-sm border border-white/20 z-10"
             style={{ backgroundColor: color }}
         >
             {name}
@@ -31,9 +31,9 @@ const FloatingCursor = ({ color, name, initialTop, initialLeft, delay, duration,
 // Lottie Animation Component
 const LottieAnimation = ({ scrolled }) => {
     return (
-        <div className="scroll-reveal mb-10 opacity-0 animate-[fadeIn_1.2s_ease-out_forwards] flex justify-center">
+        <div className="scroll-reveal mb-32 opacity-0 animate-[fadeIn_1.2s_ease-out_forwards] flex justify-center">
             <div
-                className="w-[26rem] h-[26rem] md:w-[34rem] md:h-[34rem] relative transition-transform duration-100 ease-out"
+                className="w-[26rem] h-[26rem] md:w-[30rem] md:h-[30rem] relative transition-transform duration-100 ease-out"
                 style={{ transform: `scale(${1 + scrolled * 0.0005})` }}
             >
                 <DotLottieReact
@@ -43,7 +43,7 @@ const LottieAnimation = ({ scrolled }) => {
                     style={{
                         height: '100%',
                         width: '100%',
-                        filter: 'drop-shadow(0 0 40px rgba(212, 236, 215, 0.2))'
+
                     }}
                 />
             </div>
@@ -193,7 +193,7 @@ export default function Hero() {
                 <div className="absolute inset-0 bg-glass-fluted opacity-30 mix-blend-overlay"></div>
 
                 {/* Spotlight/Vignette */}
-                <div className="absolute inset-0 bg-radial-gradient(circle at center, transparent 0%, rgba(8, 50, 32, 0.8) 100%) pointer-events-none"></div>
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(255,255,255,0.8)_100%)] pointer-events-none"></div>
             </div>
 
             {/* Grid Pattern Overlay */}
