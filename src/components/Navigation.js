@@ -68,7 +68,7 @@ export default function Navigation() {
                     <div className="flex items-center gap-8 md:gap-12">
                         {/* Desktop Navigation */}
                         <div className="hidden md:flex items-center gap-8">
-                            {['Home', 'About', 'Work'].map((item) => (
+                            {['About', 'Skills', 'Work', 'Process', 'Experience', 'Contact'].map((item) => (
                                 <a key={item} href={`#${item.toLowerCase()}`} className="text-xs font-bold uppercase tracking-[0.2em] text-black/60 hover:text-black transition-colors relative group">
                                     {item}
                                     <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-gold transition-all duration-300 group-hover:w-full"></span>
@@ -106,10 +106,12 @@ export default function Navigation() {
             <div id="menu-overlay" className={isOpen ? 'active' : ''}>
                 <div className="text-center space-y-6 flex flex-col items-center">
                     <Link href="#hero" className="menu-link serif italic block" data-text="Home" style={{ transitionDelay: '0.1s' }} onClick={closeMenu}>Home</Link>
-                    <Link href="#about" className="menu-link serif italic block" data-text="About" style={{ transitionDelay: '0.2s' }} onClick={closeMenu}>About</Link>
-                    <Link href="#" className="menu-link serif italic block" data-text="Work" style={{ transitionDelay: '0.3s' }} onClick={closeMenu}>Work</Link>
-                    <Link href="#" className="menu-link serif italic block" data-text="Services" style={{ transitionDelay: '0.4s' }} onClick={closeMenu}>Services</Link>
-                    <Link href="#" className="menu-link serif italic block" data-text="Contact" style={{ transitionDelay: '0.5s' }} onClick={closeMenu}>Contact</Link>
+                    <Link href="#about" className="menu-link serif italic block" data-text="About" style={{ transitionDelay: '0.15s' }} onClick={closeMenu}>About</Link>
+                    <Link href="#skills" className="menu-link serif italic block" data-text="Skills" style={{ transitionDelay: '0.2s' }} onClick={closeMenu}>Skills</Link>
+                    <Link href="#work" className="menu-link serif italic block" data-text="Work" style={{ transitionDelay: '0.25s' }} onClick={closeMenu}>Work</Link>
+                    <Link href="#process" className="menu-link serif italic block" data-text="Process" style={{ transitionDelay: '0.3s' }} onClick={closeMenu}>Process</Link>
+                    <Link href="#experience" className="menu-link serif italic block" data-text="Experience" style={{ transitionDelay: '0.35s' }} onClick={closeMenu}>Experience</Link>
+                    <Link href="#contact" className="menu-link serif italic block" data-text="Contact" style={{ transitionDelay: '0.4s' }} onClick={closeMenu}>Contact</Link>
                 </div>
                 <div className="absolute bottom-20 flex gap-12 text-gold text-[10px] uppercase tracking-[0.3em]">
                     <a href="#" className="hover:text-white transition-colors cursor-pointer">Instagram</a>

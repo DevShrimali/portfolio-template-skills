@@ -3,6 +3,14 @@ import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Skills from "@/components/Skills";
+import Work from "@/components/Work";
+import Process from "@/components/Process";
+import Experience from "@/components/Experience";
+import Testimonials from "@/components/Testimonials";
+import EducationCerts from "@/components/EducationCerts";
+import Insights from "@/components/Insights";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -15,7 +23,6 @@ export default function Home() {
 
     document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
 
-    // Cleanup not strictly necessary for single page, but good practice
     return () => observer.disconnect();
   }, []);
 
@@ -24,6 +31,14 @@ export default function Home() {
       <Navigation />
       <Hero />
       <About />
+      <Skills />
+      <Work />
+      <Process />
+      <Experience />
+      <Testimonials />
+      <EducationCerts />
+      <Insights />
+      <Contact />
       <Footer />
     </>
   );
